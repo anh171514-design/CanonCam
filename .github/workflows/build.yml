@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Giai nen
-        run: unzip -o CanonCamV3.zip
+        run: unzip -o CanonCamV4.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
