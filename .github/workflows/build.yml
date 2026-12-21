@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Giai nen
-        run: unzip -o "CanonCamAndroid (1).zip"
+        run: unzip -o CanonCamV2.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
